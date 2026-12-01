@@ -60,7 +60,7 @@ which this project is assessed on and all of which can fail while unattended.
 
 **SQLite.** Rejected outright. Every hard guarantee here is Postgres-specific;
 partial unique indexes and `FOR UPDATE` row locking are the mechanism, not an
-implementation detail. `CLAUDE.md` forbids even testing against it, for the
+implementation detail. `SPEC.md` forbids even testing against it, for the
 good reason that a green test suite on SQLite would prove nothing about the
 behaviour being claimed.
 
@@ -81,7 +81,7 @@ Neon closes idle connections aggressively. Without `pool_pre_ping=True` the
 application hands out a dead connection from the pool and the first request
 after an idle period fails with a stale-connection error, which looks exactly
 like a bug in the application. This is a real trap rather than a theoretical
-one, which is why it is called out in `CLAUDE.md`, listed in the failure mode
+one, which is why it is called out in `SPEC.md`, listed in the failure mode
 table, and verified directly in step 1 by leaving the deployed application idle
 for ten minutes and then hitting it.
 

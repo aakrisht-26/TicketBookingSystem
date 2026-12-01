@@ -36,7 +36,7 @@ def test_package_version_matches_pyproject() -> None:
 
 
 def test_runs_on_python_311() -> None:
-    """CLAUDE.md pins Python 3.11; a CI runner on anything else must go red."""
+    """SPEC.md pins Python 3.11; a CI runner on anything else must go red."""
     assert sys.version_info[:2] == (3, 11)
 
 

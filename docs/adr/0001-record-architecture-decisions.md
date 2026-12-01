@@ -34,7 +34,7 @@ than deleted, so the history of the reasoning survives.
 
 Every non-obvious decision now costs a few paragraphs of writing, which is a
 real tax on small changes and is the reason ADR practices lapse. The
-Definition of Done in `CLAUDE.md` names the ADR explicitly so it is checked per
+Definition of Done in `SPEC.md` names the ADR explicitly so it is checked per
 step rather than remembered.
 
 In exchange, the constraints this system accepts on purpose read as decisions.
