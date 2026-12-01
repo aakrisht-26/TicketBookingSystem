@@ -65,7 +65,7 @@ the repository, plus the file hygiene hooks.
 
 ## Working protocol
 
-The protocol in `CLAUDE.md` governs. Three parts of it matter most:
+The protocol in `SPEC.md` governs. Three parts of it matter most:
 
 **One step per branch, one step per pull request.** Branch off `main` as
 `step-NN-short-name`. Never commit to `main`. Something worth fixing that is
@@ -80,7 +80,7 @@ it and a test must assert on it. A field nobody reads, a status nobody
 branches on, an event nobody subscribes to and an error code nobody returns are
 all bugs, not future-proofing.
 
-The full Definition of Done is in `CLAUDE.md` and is reproduced as a checklist
+The full Definition of Done is in `SPEC.md` and is reproduced as a checklist
 in the pull request template.
 
 ## Commits

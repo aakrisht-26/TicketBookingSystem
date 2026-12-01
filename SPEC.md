@@ -1,4 +1,4 @@
-# CLAUDE.md - Ticket Booking System
+# SPEC.md - Ticket Booking System
 
 Root instruction file. Loaded every session and re-read after compaction. Kept short deliberately so the rules below stay reliable.
 

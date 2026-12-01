@@ -1,7 +1,7 @@
 # Backlog
 
 Real defects and deferred work found while executing a step but outside that
-step's scope. The working protocol in `CLAUDE.md` forbids fixing them in place;
+step's scope. The working protocol in `SPEC.md` forbids fixing them in place;
 they land here and are picked up by the step that owns them.
 
 Not a wishlist. An entry needs a concrete reason it matters and a step that

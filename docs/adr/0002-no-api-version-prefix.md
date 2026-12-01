@@ -5,7 +5,7 @@
 
 ## Context
 
-`CLAUDE.md` fixes the API prefix at `/api` and asks that a `/v1` segment be
+`SPEC.md` fixes the API prefix at `/api` and asks that a `/v1` segment be
 justified in a record rather than added by reflex. The reflex is strong: most
 public APIs carry one, so its absence looks like something forgotten unless the
 reasoning is written down.
